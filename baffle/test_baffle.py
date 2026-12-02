@@ -66,7 +66,7 @@ class TestBaffleQuery(unittest.TestCase):
         self.assertIn('state:open', search)
         self.assertIn('org:ros2', search)
         self.assertIn('org:ament', search)
-        self.assertIn('-repo:ros2/rosbag2', search)
+        self.assertIn('-repo:ros2/ros1_bridge', search)
 
     def test_build_issue_search(self):
         search_gfi = build_issue_search('label:"good first issue"')
@@ -75,7 +75,7 @@ class TestBaffleQuery(unittest.TestCase):
         self.assertIn('archived:false', search_gfi)
         self.assertIn('org:ros2', search_gfi)
         self.assertIn('org:ament', search_gfi)
-        self.assertIn('-repo:ros2/rosbag2', search_gfi)
+        self.assertIn('-repo:ros2/ros1_bridge', search_gfi)
         self.assertIn('label:"good first issue"', search_gfi)
         self.assertNotIn('is:pr', search_gfi)
 
